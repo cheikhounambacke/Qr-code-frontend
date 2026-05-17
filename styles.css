@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.main {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: hsl(212, 45%, 89%);
+}
+
+.card-container {
+  width: 320px;
+  background: white;
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.card-title {
+  font-size: 22px;
+  text-align: center;
+  color: hsl(218, 44%, 22%);
+}
+
+.card-description {
+  text-align: center;
+  color: hsl(220, 15%, 55%);
+  line-height: 1.5;
+}
